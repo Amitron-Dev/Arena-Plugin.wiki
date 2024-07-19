@@ -1,1 +1,1 @@
-Welcome to the Arena-Plugin wiki!
+**Bienvenue sur le wiki du plugin**
